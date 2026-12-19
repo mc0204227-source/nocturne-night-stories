@@ -1,0 +1,19 @@
+{
+  "appName": "Nocturne Stories",
+  "episodes": [
+    {
+      "id": "ep-01",
+      "title": "Midnight Whispers",
+      "duration": "12:30",
+      "audioUrl": "./audio/nocturne-rain-audio.weba%20(4)",
+      "coverUrl": ""
+    },
+    {
+      "id": "ep-02",
+      "title": "Oliver & Mia Story",
+      "duration": "10:00",
+      "audioUrl": "./audio/oliver-mia-story%20(7).webm",
+      "coverUrl": ""
+    }
+  ]
+}
