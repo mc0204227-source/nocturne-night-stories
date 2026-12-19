@@ -1,0 +1,12 @@
+{
+  "appName": "Nocturne Stories",
+  "episodes": [
+    {
+      "id": "ep-01",
+      "title": "Midnight Whispers",
+      "duration": "12:30",
+      "audioUrl": "https://example.com/ep-01.mp3",
+      "coverUrl": "https://example.com/ep-01.jpg"
+    }
+  ]
+}
